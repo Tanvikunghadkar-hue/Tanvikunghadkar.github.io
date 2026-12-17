@@ -1,61 +1,31 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-
-    <style>
-        body {
-            background-color: #0b1120;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 60px 20px;
-        }
-
-        h1 {
-            font-size: 45px;
-            color: #38bdf8;
-        }
-
-        h2 {
-            color: #a78bfa;
-        }
-
-        p {
-            color: #94a3b8;
-            line-height: 1.6;
-        }
-
-        button {
-            background-color: #2563eb;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Engineering student portfolio of Tanvi Kunghadkar">
+<title>Tanvi Kunghadkar | Portfolio</title>
+<style>
+:root{--bg:#080d1b;--panel:#111a2e;--text:#e2e8f0;--muted:#a3b1c6;--blue:#38bdf8;--purple:#a78bfa;--border:#283650}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}header{position:sticky;top:0;z-index:10;background:#080d1bf2;border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:20px}.logo{font-size:25px;font-weight:800}.logo span{color:var(--purple)}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{color:var(--text);font-size:14px}button{font:inherit;cursor:pointer}#menu{display:none;background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 12px}main{max-width:1120px;margin:auto;padding:0 24px}section{padding:72px 0;border-bottom:1px solid var(--border)}.hero{min-height:76vh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 90% 20%,#30205c88,transparent 55%),radial-gradient(ellipse at 10% 80%,#103b6080,transparent 60%)}.eyebrow{color:var(--blue);letter-spacing:3px;font-size:12px;font-weight:700}h1{font-size:clamp(42px,7vw,82px);line-height:1.06;margin:20px 0}h1 span{background:linear-gradient(90deg,var(--blue),var(--purple));background-clip:text;-webkit-background-clip:text;color:transparent}h2{font-size:clamp(26px,4vw,38px);line-height:1.2;margin:12px 0 24px}h3{margin:8px 0}p{color:var(--muted);max-width:720px}#typing{color:var(--purple);font-size:clamp(18px,3vw,25px);min-height:2em}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.btn{display:inline-block;padding:12px 22px;border-radius:9px;background:linear-gradient(100deg,#1d4ed8,#6d28d9);color:white;font-weight:600}.btn.secondary{background:transparent;border:1px solid #64748b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:24px;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:var(--purple)}.tag{color:var(--blue);font-size:12px;letter-spacing:1px}.timeline{border-left:2px solid var(--purple);padding-left:24px}.timeline article{margin-bottom:28px}.chips{display:flex;flex-wrap:wrap;gap:12px}.chips span{background:var(--panel);border:1px solid var(--border);padding:10px 16px;border-radius:30px}footer{text-align:center;padding:30px;color:var(--muted)}#top{position:fixed;bottom:20px;right:20px;border:1px solid var(--border);background:var(--panel);color:var(--blue);border-radius:50%;width:46px;height:46px} .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}@media(max-width:720px){#menu{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:20px;flex-direction:column}.links.open{display:flex}section{padding:48px 0}.hero{min-height:70vh}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
-
-    <p>HELLO, I'M</p>
-
-    <h1>Tanvi Kunghadkar</h1>
-
-    <h2>Electronics & Computer Engineering Student</h2>
-
-    <p>
-        Exploring technology, building skills
-        and turning ideas into reality.
-    </p>
-
-    <button onclick="alert('Welcome to my portfolio!')">
-        Explore My Portfolio
-    </button>
-
+<header><nav aria-label="Main navigation"><a class="logo" href="#home">T<span>K.</span></a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div><h1>Hi, I'm<br><span>Tanvi Kunghadkar.</span></h1><div id="typing">Engineer in the making.</div><p>Driven by curiosity, inspired by technology, and committed to continuous growth.</p><div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn secondary" href="#about">About me</a></div></section>
+<section id="about"><div class="eyebrow">01 / ABOUT ME</div><h2>More than a student.</h2><p>I'm an Electronics and Computer Engineering student exploring the intersection of electronics, computing and emerging technologies. I enjoy learning new concepts, developing practical skills and challenging myself to grow academically and personally.</p><p>I believe that consistent effort, curiosity and meaningful experiences are the foundations of a successful future.</p></section>
+<section id="education"><div class="eyebrow">02 / EDUCATION</div><h2>My academic journey</h2><div class="timeline"><article><span class="tag">UNDERGRADUATE · IN PROGRESS</span><h3>Electronics and Computer Engineering</h3><p>Exploring electronic circuits, programming, mathematics, data science and computer systems.</p></article><article><span class="tag">FOUNDATION</span><h3>First-year engineering</h3><p>Developed foundational knowledge of engineering science, mathematics and programming.</p></article></div></section>
+<section id="skills"><div class="eyebrow">03 / TECHNICAL SKILLS</div><h2>My growing toolkit</h2><div class="grid"><article class="card"><span class="tag">PROGRAMMING</span><h3>C &amp; Python</h3><p>Foundational programming, functions, arrays and problem solving.</p></article><article class="card"><span class="tag">COMPUTING</span><h3>Data Structures</h3><p>Learning linked lists, stacks, queues, trees and algorithms.</p></article><article class="card"><span class="tag">HARDWARE</span><h3>Electronics</h3><p>Analog and digital circuits, logic gates and operational amplifiers.</p></article><article class="card"><span class="tag">ANALYTICS</span><h3>Data Science</h3><p>Statistics, data preparation and visualization fundamentals.</p></article><article class="card"><span class="tag">SIMULATION</span><h3>MATLAB</h3><p>Exploring wireless communication and simulation tools.</p></article><article class="card"><span class="tag">WEB</span><h3>HTML, CSS &amp; GitHub</h3><p>Learning web development and website publishing.</p></article></div></section>
+<section id="projects"><div class="eyebrow">04 / PROJECTS</div><h2>Learning by building.</h2><div class="grid"><article class="card"><span class="tag">MATLAB · WORKSHOP EXERCISE</span><h3>5G Network Simulation</h3><p>Explored signal propagation and wireless coverage through MATLAB workshop exercises.</p></article><article class="card"><span class="tag">WEB DEVELOPMENT</span><h3>Personal Portfolio</h3><p>A responsive personal website using HTML, CSS, JavaScript and GitHub Pages.</p><a href="https://github.com/tanvikunghadkar-hue/Tanvikunghadkar.github.io">View repository →</a></article><article class="card"><span class="tag">ACADEMIC PRACTICALS</span><h3>Analog &amp; Digital Circuits</h3><p>Coursework involving operational amplifiers, counters and digital-to-analog converters.</p></article></div></section>
+<section id="experience"><div class="eyebrow">05 / CERTIFICATIONS &amp; WORKSHOPS</div><h2>Learning beyond the classroom</h2><div class="grid"><article class="card"><span class="tag">WORKSHOP</span><h3>IEEE MATLAB Workshop</h3><p>Explored 5G communication, ray tracing and network simulation.</p></article><article class="card"><span class="tag">CONTINUOUS LEARNING</span><h3>Professional development</h3><p>Building technical knowledge through coursework, practice and independent learning.</p><!-- Add verified certificates here when available. --></article></div></section>
+<section id="achievements"><div class="eyebrow">06 / ACHIEVEMENTS</div><h2>Personal milestones</h2><div class="grid"><article class="card"><h3>Published my first website</h3><p>Created and launched a personal portfolio using GitHub Pages.</p></article><article class="card"><h3>Engineering foundations</h3><p>Completed first-year engineering and progressed to further technical studies.</p></article></div></section>
+<section id="interests"><div class="eyebrow">07 / PERSONAL INTERESTS</div><h2>Life beyond academics</h2><div class="chips"><span>Creative work</span><span>Technology exploration</span><span>Travel &amp; new experiences</span><span>Personal growth</span><span>Health &amp; wellness</span></div></section>
+<section id="goals"><div class="eyebrow">08 / CAREER GOALS</div><h2>Building my future</h2><div class="grid"><article class="card"><h3>Academic growth</h3><p>Strengthen my engineering fundamentals and develop practical problem-solving skills.</p></article><article class="card"><h3>Career readiness</h3><p>Explore career paths in electronics and computing, build meaningful projects and prepare for internships.</p></article><article class="card"><h3>Personal independence</h3><p>Become more confident, disciplined and capable of making informed career decisions.</p></article></div></section>
+<section id="contact"><div class="eyebrow">09 / CONTACT</div><h2>Let's connect.</h2><p>Explore my work and professional journey through my online profiles.</p><div class="actions"><a class="btn" href="https://github.com/tanvikunghadkar-hue" target="_blank" rel="noopener noreferrer">GitHub ↗</a><!-- Replace the span below with an anchor to your own LinkedIn profile when ready. --><span class="btn secondary" aria-label="LinkedIn profile not added yet">LinkedIn — coming soon</span></div></section>
+</main><footer>© <span id="year"></span> Tanvi Kunghadkar · Keep learning. Keep building.</footer><button id="top" aria-label="Back to top" hidden>↑</button>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));document.getElementById('year').textContent=new Date().getFullYear();const topButton=document.getElementById('top');window.addEventListener('scroll',()=>{topButton.hidden=window.scrollY<400;},{passive:true});topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const words=['Engineer in the making.','Curious learner.','Building my future.'];let w=0,i=0,deleting=false;const typing=document.getElementById('typing');function type(){const word=words[w];i+=deleting?-1:1;typing.textContent=word.slice(0,i);let delay=deleting?35:75;if(!deleting&&i===word.length){deleting=true;delay=1600;}else if(deleting&&i===0){deleting=false;w=(w+1)%words.length;delay=250;}setTimeout(type,delay);}type();if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.08});document.querySelectorAll('main section:not(.hero)').forEach(s=>{s.classList.add('reveal');observer.observe(s);});}}
+</script>
 </body>
 </html>
